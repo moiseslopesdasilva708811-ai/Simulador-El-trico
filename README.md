@@ -1,4 +1,4 @@
-# ⚡ ElectricLab - Simulador Elétrico 
+# ⚡Simulador Elétrico 
 
 Um simulador elétrico interativo desenvolvido com HTML, CSS e JavaScript, capaz de calcular grandezas fundamentais como **tensão, corrente, resistência e potência elétrica**, com base na Lei de Ohm.
 ---
