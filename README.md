@@ -6,7 +6,7 @@ Um simulador elétrico interativo desenvolvido com HTML, CSS e JavaScript, capaz
 ## 🚀 Demonstração
 
 🔗 Acesse o projeto online:  
-https://moiseslopesdasilva708811-ai.github.io/simulador-eletrico/
+https://moiseslopesdasilva708811-ai.github.io/Simulador-El-trico/
 
 ---
 
